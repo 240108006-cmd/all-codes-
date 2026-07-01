@@ -1,0 +1,27 @@
+body{
+  background-color: blue;
+}
+.todoadder{
+  border-top-left-radius: 9999px;
+  border-bottom-left-radius: 9999px;
+  padding-left: 25px;
+  color: black;
+  background-color: white;
+  height: 40px;
+  width: 400px;
+  font-size: 1.2rem;
+
+}
+.addbutt{
+  height: 45px;
+  width: 50px;
+  background-color: green;
+  position: relative;
+  left: 425px;
+  bottom: 45px;
+  border-top-right-radius: 9999px;
+  border-bottom-right-radius: 9999px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

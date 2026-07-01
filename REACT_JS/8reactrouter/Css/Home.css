@@ -1,0 +1,20 @@
+
+.main{
+    position: absolute;
+    right: 380px;
+    bottom: 400px;
+    text-align: end;
+}
+.main p{
+    height: 40px;
+    width: 120px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(138, 50, 19);
+    margin-left: 170px;
+}
+.img2{
+    margin-left: 180px;
+}

@@ -1,0 +1,49 @@
+.getin{
+    background-color: aquamarine;
+    height: 340px;
+    width: 340px;
+    padding-left: 20px;
+    padding-top: 20px;
+    
+}
+.getin p{
+    font-size: 1.2rem;
+    text-align: center;
+}
+.getin h1{
+    text-align: center;
+}
+.getin i{
+    margin-right: 30px;
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    
+
+}
+input{
+    height: 40px;
+    width: 380px;
+    margin-bottom: 25px;
+    border-radius: 7px;
+    
+    padding-left: 20px;
+}
+.submit{
+    
+    color: white;
+    height: 40px;
+    width: 100px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(138, 50, 19);
+}
+.outer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 80px;
+}

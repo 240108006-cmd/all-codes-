@@ -1,0 +1,25 @@
+.footerupper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 200px;
+}
+.fur{
+    width: 400px;
+}
+.col1,.col2,.col3{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.col1 p{
+    font-weight: bold;
+}
+.links{
+    text-decoration: none;
+    color: grey;
+    font-weight: bold;
+}
+
+
+
