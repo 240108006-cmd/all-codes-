@@ -1,5 +1,5 @@
 import {configureStore} from "@reduxjs/toolkit"
-import todoReducer from "./Todoslice"
+import authReducer from "./Todoslice"
 export let Todostore = configureStore({
-    reducer: todoReducer
+    reducer: authReducer
 })
